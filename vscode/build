@@ -10,6 +10,7 @@ installVSCode() {
         code
         adobe-source-code-pro-fonts
         openssh-askpass
+        openssl3-libs
         libsecret
         graphviz
         vim
